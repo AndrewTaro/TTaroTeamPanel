@@ -196,6 +196,9 @@
           "default": true
         },
         {
+          "kind": "divider"
+        },
+        {
           "kind": "setting",
           "control": "toggle",
           "key": "teamPanel.playerInfo.clan",
@@ -258,6 +261,9 @@
           "default": false
         },
         {
+          "kind": "divider"
+        },
+        {
           "kind": "setting",
           "control": "toggle",
           "key": "teamPanel.shipInfo.tier",
@@ -270,6 +276,9 @@
           "key": "teamPanel.shipInfo.highlightPremium",
           "label": "IDS_TT_HIGHLIGHT_PREMIUM_TIER",
           "default": false
+        },
+        {
+          "kind": "divider"
         },
         {
           "kind": "setting",
@@ -326,11 +335,17 @@
           "default": true
         },
         {
+          "kind": "divider"
+        },
+        {
           "kind": "setting",
           "control": "toggle",
           "key": "teamPanel.shipInfo.kills",
           "label": "IDS_TT_KILL_COUNT",
           "default": true
+        },
+        {
+          "kind": "divider"
         },
         {
           "kind": "setting",
@@ -389,6 +404,9 @@
                   "phrase": "IDS_ALT_VISION_MODE_2"
                 }
               ]
+            },
+            {
+              "kind": "divider"
             },
             {
               "kind": "setting",
@@ -466,6 +484,9 @@
               }
             },
             {
+              "kind": "divider"
+            },
+            {
               "kind": "setting",
               "control": "toggle",
               "key": "teamPanel.mods.consumablesMonitor.others",
@@ -489,6 +510,9 @@
                   }
                 ]
               }
+            },
+            {
+              "kind": "divider"
             },
             {
               "kind": "setting",
