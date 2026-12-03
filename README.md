@@ -17,8 +17,11 @@ You can personalize it to be the simplest team panel, or the most info-flooded o
 # Install
 1. Download a zip.
 2. Unzip the archive and you should get `gui`, `PnFMods`, `ModSchemas`, `ForgeBlueprints` folders, and `PnFModsLoader.py`.
-3. Move them to `(wows)/bin/(latest_number)/res_mods/`. So the path will look like `res_mods/gui/unbound2/mods/ttaro_teampanel.unbound`
+3. Move them to `(wows)/bin/(latest_number)/res_mods/`. So the path will look like `res_mods/gui/unbound2/@ttaro/team_panel.unbound`
 4. Done!
+
+> [!IMPORTANT]
+> Updating from an older version? Delete `res_mods/gui/unbound2/PnFMods/TTaroTeamPanel.unbound` first. The file moved to `gui/unbound2/@ttaro/team_panel.unbound`, and the old one left in place can break the mod.
 
 # Requirements
 [TTaro Mod Config](../../../TTaroModUtils): You must install this config in order to activate the mod.
